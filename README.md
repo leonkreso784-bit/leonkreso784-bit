@@ -30,8 +30,6 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 | --- | --- |
 | **[jsonreel](https://github.com/leonkreso784-bit/jsonreel)** | JSON in, animated explainer video out. A zero-dependency browser player that AI models can write for. [Demo →](https://leonkreso784-bit.github.io/jsonreel/) |
 | **[Sokratis](https://github.com/leonkreso784-bit/SOKRATIS)** | A desktop app that reads a git repository and reports work statistics, hours per branch and documentation health. Built with Rust, Tauri 2 and Svelte 5. |
-| **[kidvo](https://github.com/leonkreso784-bit/kidvo)** | Free browser games that teach children aged 7 to 13 to use AI responsibly. [kidvo.eu →](https://kidvo.eu) |
-| **[Marlon](https://github.com/leonkreso784-bit/marlon-merlin-mcp)** | A read-only MCP server for Merlin (SRCE Moodle). It gives AI agents access to grades, deadlines and course files. |
 
 ## Client work
 
