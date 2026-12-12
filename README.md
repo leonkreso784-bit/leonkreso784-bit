@@ -12,8 +12,8 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 
 ## Highlights
 
-- **HotelixSim** has been accepted into a **startup incubator**.
-- **Sokrat Study** grew from 100 to 800 users in its first month.
+- **HotelixSim** has been accepted into the **STEP RI startup incubator** (Science and Technology Park of the University of Rijeka).
+- **Sokrat Study** grew from 100 to 800 users in its first month, and lets students build study materials through their own AI assistant over MCP.
 - **3rd place at Ri-Hack 4.0**, out of 8 teams, for an AI-driven hotel simulation built in 24 hours.
 - **Client work for a successful election campaign** in Ontario, Canada.
 
@@ -21,18 +21,20 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 
 | | |
 | --- | --- |
-| **[Sokrat Study](https://www.sokratstudy.com)** | A study platform for university students. You write a term once and get flashcards, quizzes and fill-in exercises. It works offline as a PWA and comes in Croatian and English. Built with JavaScript, Supabase and Playwright. |
-| **HotelixSim** | A hotel management simulation for hospitality students. Students run a hotel, and AI plays the guests and a mentor. It is currently in a startup incubator. |
+| **[Sokrat Study](https://www.sokratstudy.com)** · [code](https://github.com/leonkreso784-bit/sokratstudy) | A free, open-source study platform built around an **MCP connector**: students connect Claude or ChatGPT, and their AI assistant turns notes or a PDF into a full study material with a study text, flashcards, a quiz and fill-in exercises. Also 64 ready-made subjects at 3 faculties, 168 data-generated videos and auto-graded exercises. Vanilla JS, Supabase, AGPL-3.0. |
+| **[Sokratis](https://github.com/leonkreso784-bit/SOKRATIS)** | A free Windows desktop app that reads a git repository and reports work statistics, hours per branch and documentation health. Built with Rust, Tauri 2 and Svelte 5. |
+| **HotelixSim** | A hotel management simulation for hospitality students. Students run a hotel, and AI plays the guests and a mentor. It is currently in the STEP RI startup incubator. |
 
 ## Open source
 
 | | |
 | --- | --- |
 | **[jsonreel](https://github.com/leonkreso784-bit/jsonreel)** | JSON in, animated explainer video out. A zero-dependency browser player that AI models can write for. [Demo →](https://leonkreso784-bit.github.io/jsonreel/) |
-| **[Sokratis](https://github.com/leonkreso784-bit/SOKRATIS)** | A desktop app that reads a git repository and reports work statistics, hours per branch and documentation health. Built with Rust, Tauri 2 and Svelte 5. |
 
 ## Client work
 
+- **StageMedia (Opatija)**: automation for Instagram Reels. A Telegram bot turns a photo or video and a
+  short note into a branded 1080×1920 Reel, posted only after the owner approves. Python, Claude and FFmpeg.
 - **[Ivana White for LaSalle](https://www.ivanawhiteforlasalle.ca)**: a campaign website for a town council
   candidate in Ontario, with contact and lawn-sign forms, events and endorsements. Built with Next.js,
   Supabase and Resend. The candidate was elected.
@@ -46,7 +48,7 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 
 <img src="assets/tech-tools.svg" alt="React, Svelte, Node.js, PostgreSQL, Supabase, Vercel, Git, Railway" />
 
-Also: Next.js, Tauri, Tailwind CSS, Claude API and MCP, FFmpeg, Playwright, Blender.
+Also: MCP servers, Claude API, Next.js, Tauri, Tailwind CSS, FFmpeg, Playwright, Blender.
 
 ## Activity
 
