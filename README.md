@@ -36,6 +36,9 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 - **[Ivana White for LaSalle](https://www.ivanawhiteforlasalle.ca)**: a campaign website for a town council
   candidate in Ontario, with contact and lawn-sign forms, events and endorsements. Built with Next.js,
   Supabase and Resend. The candidate was elected.
+- **[Resnik](https://resnik.vercel.app)**: an interactive sales presentation for a tourist resort in Kaštel
+  Štafilić near Split, with a 3D model built from the architect's drawings, in English, Croatian and
+  German. Built with Next.js, three.js and Python.
 
 ## Stack
 
