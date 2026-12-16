@@ -22,7 +22,7 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://www.sokratstudy.com"><img src="assets/sokrat-demo.gif" width="300" alt="Sokrat Study on a phone: the home screen, a subject's lesson home, flipping a flashcard, answering a quiz question and reading the study text"></a>
+      <a href="https://www.sokratstudy.com"><img src="assets/sokrat-demo.gif" width="240" alt="Sokrat Study on a phone: the home screen, a subject's lesson home, flipping a flashcard, answering a quiz question and reading the study text"></a>
       <br><sub><b>Sokrat Study</b>: catalogue → lesson → flashcards → quiz → study text</sub>
     </td>
     <td align="center" width="50%">
