@@ -17,26 +17,11 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 - **3rd place at Ri-Hack 4.0**, out of 8 teams, for an AI-driven hotel simulation built in 24 hours.
 - **Client work for a successful election campaign** in Ontario, Canada.
 
-## See it in action
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://www.sokratstudy.com"><img src="assets/sokrat-demo.gif" width="240" alt="Sokrat Study on a phone: the home screen, a subject's lesson home, flipping a flashcard, answering a quiz question and reading the study text"></a>
-      <br><sub><b>Sokrat Study</b>: catalogue → lesson → flashcards → quiz → study text</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://leonkreso784-bit.github.io/jsonreel/"><img src="https://raw.githubusercontent.com/leonkreso784-bit/jsonreel/main/media/demo.gif" width="360" alt="A jsonreel video: a title scene, a receptionist greeting a tourist in an office, and a quiz with the correct answer highlighted"></a>
-      <br><sub><b>jsonreel</b>: a JSON script played as an animated explainer</sub>
-    </td>
-  </tr>
-</table>
-
 ## Products
 
 | | |
 | --- | --- |
-| **[Sokrat Study](https://www.sokratstudy.com)** · [code](https://github.com/leonkreso784-bit/sokratstudy) | A free, open-source study platform built around an **MCP connector**: students connect Claude or ChatGPT, and their AI assistant turns notes or a PDF into a full study material with a study text, flashcards, a quiz and fill-in exercises. Also 64 ready-made subjects at 3 faculties, 168 data-generated videos and auto-graded exercises. Vanilla JS, Supabase, AGPL-3.0. |
+| **[Sokrat Study](https://www.sokratstudy.com)** · [code](https://github.com/leonkreso784-bit/sokratstudy) | <a href="https://www.sokratstudy.com"><img src="assets/sokrat-demo.gif" width="150" align="right" alt="Sokrat Study on a phone: the catalogue, a lesson, a flashcard, a quiz question and the study text"></a> A free, open-source study platform built around an **MCP connector**: students connect Claude or ChatGPT, and their AI assistant turns notes or a PDF into a full study material with a study text, flashcards, a quiz and fill-in exercises. Also 64 ready-made subjects at 3 faculties, 168 data-generated videos and auto-graded exercises. Vanilla JS, Supabase, AGPL-3.0. |
 | **[Sokratis](https://github.com/leonkreso784-bit/SOKRATIS)** | A free Windows desktop app that reads a git repository and reports work statistics, hours per branch and documentation health. Built with Rust, Tauri 2 and Svelte 5. |
 | **HotelixSim** | A hotel management simulation for hospitality students. Students run a hotel, and AI plays the guests and a mentor. It is currently in the STEP RI startup incubator. |
 
