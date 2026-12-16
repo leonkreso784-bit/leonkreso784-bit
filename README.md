@@ -17,6 +17,21 @@ hospitality management at FMTU Opatija, so I usually build for problems I see up
 - **3rd place at Ri-Hack 4.0**, out of 8 teams, for an AI-driven hotel simulation built in 24 hours.
 - **Client work for a successful election campaign** in Ontario, Canada.
 
+## See it in action
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://www.sokratstudy.com"><img src="assets/sokrat-demo.gif" width="300" alt="Sokrat Study on a phone: the home screen, a subject's lesson home, flipping a flashcard, answering a quiz question and reading the study text"></a>
+      <br><sub><b>Sokrat Study</b>: catalogue → lesson → flashcards → quiz → study text</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://leonkreso784-bit.github.io/jsonreel/"><img src="https://raw.githubusercontent.com/leonkreso784-bit/jsonreel/main/media/demo.gif" width="360" alt="A jsonreel video: a title scene, a receptionist greeting a tourist in an office, and a quiz with the correct answer highlighted"></a>
+      <br><sub><b>jsonreel</b>: a JSON script played as an animated explainer</sub>
+    </td>
+  </tr>
+</table>
+
 ## Products
 
 | | |
